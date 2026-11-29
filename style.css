@@ -438,7 +438,7 @@ font-size: 30px;
 
   .features__list {
   display: grid;
-  grid-template-columns: repeat(3, 350px);
+  grid-template-columns: repeat(3, 250px);
   column-gap: 80px;
   row-gap: 60px;
   justify-content: center;
@@ -457,18 +457,17 @@ font-size: 30px;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
-  
-  .quality__text {
+  }
+  /* .quality__text {
     flex: 1;
     max-width: 500px;
 }
 
 .quality__wrapper {
     flex: 1;
-}
+} */
    
-  }
+  
 
   .quality__h2 {
     color:#6415ff;
