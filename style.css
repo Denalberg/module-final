@@ -17,9 +17,10 @@ html, body {
 h1 {
   font-weight: 900px;
   font-size: 37px;
-  letter-spacing: .06;
+  letter-spacing: 2px;
   font-family: "Inter", sans-serif;
-
+   margin-left: 12px;
+   letter-spacing: 0.6px
 }
 
 .logo {
@@ -264,10 +265,8 @@ margin-left: 0px;}
     padding: 20px
   }
   .template__img {
-    width: 400px;
-
-    opacity: 0.5;
-    margin-top: 10px;
+    width: 100%;
+    max-width: 768px;
   }
 
   .customers {
@@ -280,20 +279,17 @@ margin-left: 0px;}
   }
 
 
-.templates__page,
-.sitting {
-  flex: 1;
-  min-width: 0;
+.templates__page{
+  flex:1 ;
+  min-width: 50%;
 }
-  .sitting {
-  
-    padding:0;
-  }
+.sitting {
+  width: calc(100% - 40%)
+}
 
 .sitting__image {
-  display: block;
-  width: 500px;
-  height: auto;
+width: 100%;
+max-width:768px;
 }
   .email {
     position: relative;
