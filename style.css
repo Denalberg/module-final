@@ -257,12 +257,12 @@ margin-left: 0px;}
 .all__elements{
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
-    gap: 32px;
+    justify-content: space-between;
+   
     width:100%;
-    max-width:  1600px;
+    max-width:  1280px;
     margin: 0 auto;
-    padding: 20px
+ 
   }
   .template__img {
     width: 100%;
@@ -280,8 +280,7 @@ margin-left: 0px;}
 
 
 .templates__page{
-  flex:1 ;
-  min-width: 50%;
+ width: 40%
 }
 .sitting {
   width: calc(100% - 40%)
