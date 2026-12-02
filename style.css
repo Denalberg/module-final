@@ -227,8 +227,10 @@ h1 {
   /* first page */
  
    
+#first__page {
+  padding: 96px;
+}
 
-;
   
 .templates__page{
   display: flex;
@@ -265,8 +267,10 @@ margin-left: 0px;}
  
   }
   .template__img {
-    width: 100%;
-    max-width: 768px;
+  margin-top: 16px;
+  padding-right: 128px;
+  opacity: 0.5;
+  width: 100%;
   }
 
   .customers {
