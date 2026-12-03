@@ -318,11 +318,11 @@ max-width:768px;
 
   .email__button {
     position: absolute;
-    font-size: 23px;
+    font-size: 14px;
     width:150px;
     padding: 8px;
     margin-left: -170px;
-    margin-top: 10px;
+    margin-top: 17px;
     border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
@@ -462,71 +462,64 @@ font-size: 25px;
   .whole__page {
      display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    max-width: 40%;
   }
-  /* .quality__text {
-    flex: 1;
-    max-width: 500px;
-}
 
-.quality__wrapper {
-    flex: 1;
-} */
-   
+
+  
   
 
   .quality__h2 {
     color:#6415ff;
     font-family: "inter", sans-serif;
     letter-spacing: 1.6px;
-    margin-bottom: -29px;
+   font-size: 16px;
   }
+
 
   .quality__h1{
-    font-size: 70px;
+    font-size: 48px;
      font-family: "inter", sans-serif;
-     letter-spacing: 1.1px;
-     font-weight: 30px;
+     letter-spacing: 0.025em;
+     font-weight: 900;
      color: rgb(36, 62, 99);
-     margin-bottom: -5px;
-     line-height: 90px ;
+     margin-bottom: -10px;
+    
   }
-
+.p2{
+  width:80%
+}
   .quality__para{
     font-family: "inter", sans-serif; 
     color: #7c8ba1;
-    font-size: 30px;
-    line-height: 40px;
-    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.625;
+    margin:0;
+    text-align: left;
     
   }
 
   .quality{
     background-color: #6415ff;
     color: white;
-    font-size: 20px;
+    font-size: 14px;
     font-weight: bold;
-    padding: 15px;
-    width: 200px;
+    padding: 12px 32px;
     border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
     border-bottom-right-radius: 30px;
     font-family: "inter", sans-serif; 
+    border: none;
   }
 
 .hero__1{
-  
-  
-  
-    height: 400px;
-    
-    
-}
+   height: 350px;}
 
   .quality__image {
-    border: solid  1px #7c8ba1;
+    border: solid 2px #e5e7eb;
     position: relative;
     padding: 0;
     display: block;
@@ -537,18 +530,12 @@ font-size: 25px;
 
     
 
-
   #quality__work{
     display: flex;
-    align-items: center;
-    justify-content:center;
-    text-align: left;
-    margin: 0 auto;
-    padding: 20px;
-    max-width: 100%;
-  gap: 300px;
-  flex-wrap: wrap;
-  }
+     align-items: center;
+    justify-content: center; 
+    
+  } 
   
   
    
