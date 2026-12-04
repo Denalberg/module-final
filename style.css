@@ -21,7 +21,7 @@ h1 {
   font-size: 24px;
   letter-spacing: 0.6px;
   font-family: "Inter", sans-serif;
-   margin-left: 12px;
+
    letter-spacing: 0.6px
 }
 
@@ -263,7 +263,7 @@ margin-left: 0px;}
     display: flex;
     align-items: center;
     justify-content: space-between;
-   
+   flex-wrap: wrap;
     width:100%;
     max-width:  1280px;
     margin: 0 auto;
@@ -559,12 +559,15 @@ font-size: 25px;
   
 
 /* Steps */
-.steps__image{
-  height: 300px;
- 
+.steps__image {
+  height: 350px
 }
+
 .steps__images {
-  align-content: center;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .steps__grid {
   display: none;
@@ -580,10 +583,10 @@ font-size: 25px;
   flex-direction: row;
   margin: 0 auto;
   justify-content:center ;
-  margin-top: 400px;
+  margin-top: 200px;
   margin-bottom: 400px;
-flex-wrap: wrap;
-gap: 200px;
+  align-items: center;
+
 
   
 }
@@ -592,18 +595,21 @@ gap: 200px;
 
 .steps__h2 {
   color:#6415ff;
-  font-size: 30px;
+  font-size: 16px;
   font-family: "inter", sans-serif; 
- 
+ font-weight: 700;
+  letter-spacing: 1.6px;
 }
 
 
-.class__number1,.class__number2,.class__number3{
-  font-size: 60px ;
-  margin-left: -100px;
-  color:#cbd5e0;
 
+  .class__number1,
+  .class__number2, .class__number3 {
+  color:#cbd5e0;
+font-weight: 600;
   position: relative;
+  font-family: "inter", sans-serif; 
+  font-size: 35px;
 
 
   
@@ -612,7 +618,7 @@ gap: 200px;
 .class__description {
 
   font-family: "inter", sans-serif; 
-  font-size: 20px;
+  font-size: 14px;
   
   margin-top: -100px;
   color: #718096;
@@ -622,19 +628,21 @@ gap: 200px;
 }
 
 .steps__h1
-{font-size: 70px;
+{font-size: 48px;
 
 
 }
 
 .class__step--title {
-  margin-top: 40px;
-  font-size: 30px;
+  margin-top: 60px;
+  font-size: 20px;
   font-weight: bold;
-  color:#243e63
+  color:#243e63;
+  margin-left: 70px;
 }
-.steps__text {
-  /* margin:0 auto */
+.steps__para {
+  line-height: 2;
+  margin-left: 70px;
 }
 
 
