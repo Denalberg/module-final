@@ -650,23 +650,25 @@ font-weight: 600;
 
 .h2__values{
   color:#6415ff;
-  font-size: 30px;
+  font-size: 16px;
   font-family: "inter", sans-serif; 
 }
 
 .h1__values {
   color: rgb(36, 62, 99);
-  font-size: 60px;
+  font-size: 48px;
   font-family: "inter", sans-serif; 
+  font-weight: 900;
  
 }
 
 .para__values {
   font-family: "inter", sans-serif;
-  font-size: 25px;
+  font-size: 18px;
   color:#7c8ba1; 
-  line-height: 40px;
+  line-height: 1.625;
   margin-bottom: 70px;
+  font-weight: 500;
 }
 .values__row {
   display: flex;
@@ -678,16 +680,16 @@ font-weight: 600;
   color:#243e63;
   font-weight: bold;
    font-family: "inter", sans-serif;
-   font-size: 30px;
+   font-size: 20px;
    position: relative;
-   margin-left: 80px;
+   margin-left: 60px;
 }
 
 .values__icon--one {
  background-color: #9ae6b4;
  border: none;
- height:50px;
- width: 50px;
+ height: 40px;
+ width: 40px;
  border-radius: 50%;
  padding: 10px;
  position: absolute;
@@ -696,8 +698,8 @@ font-weight: 600;
 .values__icon--two {
 background-color: #feb2b2;
  border: none;
- height:50px;
- width: 50px;
+ height:40px;
+ width:40px ;
  border-radius: 50%;
  padding: 10px;
  position: absolute;
@@ -711,7 +713,7 @@ background-color: #feb2b2;
 
 .values__item--para {
   font-family:  "inter", sans-serif;
-  font-size: 25px;
+
   color: #718096;
   padding: 20px;
 }
@@ -727,22 +729,23 @@ background-color: #feb2b2;
 }
 
 .values__button {
-  font-size: 20px;
+  font-size: 16px;
   font-family:  "inter", sans-serif;
   background-color:#6415ff; 
   color: white;
-  padding:20px;
+  padding:10px;
   border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
     border-bottom-right-radius: 30px;
    font-weight: bold;
-   width: 300px;
+   width: 150px;
    cursor: pointer;
+   border: none;
 }
 
 .prototype{
-  height: 400px
+  height: 500px
 }
 
 /* pricing */
