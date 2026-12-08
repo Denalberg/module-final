@@ -21,7 +21,7 @@ h1 {
   font-size: 24px;
   letter-spacing: 0.6px;
   font-family: "Inter", sans-serif;
-margin-left: 10px;
+  
    letter-spacing: 0.6px
 }
 
@@ -1069,31 +1069,33 @@ box-shadow: 0 15px 30px rgba(0,0,0,0.35);
 /* Testimonials */
 
 
-.testimonials__container {
-  margin: 0 auto;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-wrap: wrap;
   
  
   
   
+.testimonials__text{
+  
+  display: flex;
+  flex-direction: column;
+  margin-left:-150px;
+
+  margin-top: 150px;
+  width:40%
 }
 
 
   
 
 .test__h2 {
-  font-size:25px;
-  font-weight: bold;
+  font-size:16px;
+  font-weight: 700;
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5px;
   color:#6415ff;}
 
   .test__h1 {
-  font-size: 40px;
-  font-weight: bold;
+  font-size: 48px;
+  
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5px;
   font-weight: 900;
@@ -1101,74 +1103,82 @@ box-shadow: 0 15px 30px rgba(0,0,0,0.35);
   }
 
   .test__para {
-  font-size: 10px;
+  
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5px;
   color:#718096;
-  line-height: 40px;
-  font-weight: 600;
-  font-size: 25px;
+  line-height: 1.625;
+  font-weight: 500;
+  font-size: 18px;
 
   }
 
   .testimonial__rating {
   color:rgba(246, 173, 85);
-  font-size: 25px;
+  font-weight: 900;
 }
 
 .test__h3 {
   color:#4a5568;
   font-family:  "inter", sans-serif;
-  font-size: 30px;
-  font-weight: bold;
+  line-height: 1.625;
+  font-weight: 700;
+  font-size: 1.25rem;
 }
 
 .test__para2 {
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5px;
-  color:#718096;
-  line-height: 40px;
-  font-weight: 600;
-  font-size: 20px;
+  color:rgb(74 85 104);
+  line-height: 1.625;
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
 
 }
-
+.container__pic {
+  display: flex;
+  justify-content: center;
+  width:50%
+}
 .test__pic {
-  width: 150px;
-  height: 150px;
+  width: 80px;
+  height: 80px;
   border-radius: 50%;
  
 }
 
 .pic__h {
   font-family:  "inter", sans-serif;
-  font-size: 30px;
+  font-size: 1.25rem;
   letter-spacing: 1.5px;
-  color:#4a5568
+  color:#4a5568;
+  line-height: 1.625;
+  font-weight: 700;
 }
 
 .pic__p {
   font-family:  "inter", sans-serif;
-  font-size: 20px;
+  font-size: 1rem;
   letter-spacing: 1.5px;
   color:#718096;
-  line-height: 40px;
-  font-weight: 600;
+  line-height: 1.625;
+  font-weight: 500;
   margin-top: -20px
 }
 
 .left__button, .right__button {
-  height: 70px;
-  width:70px;
+
   border-radius: 50%;
   border: none;
-  padding: 10px;
-  margin: 20px;
-  transition: transform .3s ease, background-color .3s ease;
+  padding: 16px;
+  margin: 0 12px;
+  transition: transform .3s ease;background-color .3s ease;
 }
 
 .left__tag, .right__tag {
-  height: 30px
+  height: 15px
 }
 
 .left__button:hover, .right__button:hover {
@@ -1183,7 +1193,7 @@ box-shadow: 0 15px 30px rgba(0,0,0,0.35);
 }
 
 .love__pic{
-  height: 300px;
+  width: 70%;
 }
 
 .test__people {
@@ -1192,9 +1202,7 @@ box-shadow: 0 15px 30px rgba(0,0,0,0.35);
   justify-content:flex-start;
 }
 .pic__text {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+ margin-left: 20px;
 
 }
 .test__whole {
