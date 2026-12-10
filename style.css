@@ -1490,19 +1490,23 @@ text-underline-offset: 10px;}
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: 100px;}
+  margin-bottom: 100px;
+  width: 100%;
+  max-width: 100%
+}
 
 
   .email__button {
-    margin-left: 170;
+    margin-left: -340px;
     margin-top: 90px;
   }
 
   .template__img {
-display: flex;
+
   align-items: center;
   justify-content: center;
  padding: unset;
+ width: 50%;
 
 }
 .template__header {
@@ -1518,8 +1522,8 @@ display: flex;
 .template__email {
   justify-content: center;
   text-align: center;
+  width: 100%
 }
-
 
 .trusted__customers {
   text-align: center;
