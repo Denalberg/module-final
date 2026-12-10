@@ -378,7 +378,7 @@ margin-bottom: 50px;
     display:flex;
     flex-wrap: wrap;
     flex-direction: column;
-    align-items;
+   
     position: relative;
   }
 
@@ -769,34 +769,38 @@ flex-direction: column;
 }
 
 .pricing__title {
-  font-size: 35px;
+  font-size: 16px;
   color:#6415ff ;
 font-family:  "inter", sans-serif;
    align-items: center;
    justify-content: center;}
 
   .second__title {
-    font-size: 70px;
+    font-size: 48px;
     color:rgb(36, 62, 99);
     font-family:  "inter", sans-serif; 
+    font-weight: 900;
+    letter-spacing: 0.025em;
+    line-height: 1.25;
   }
     
     .pricing__para {
        font-family:  "inter", sans-serif;
-        font-size: 25px;
+        font-size: 18px;
         color:#718096;
         text-align: center;
+        font-weight: 500;
+        line-height: 1.625;
 
     }
 
 .pricing__panels1 {
-  border: solid 2px#718096;
-  width:500px; 
+  border: solid 2px rgb(229, 231, 235);
+  width:400px; 
   padding: 50px;
   display: flex;
   flex-direction: column;
-  align-items:center ;
-  height:900px ;
+  align-items:center  ;
   border-radius: 10px;
   position: relative;
   z-index: 10;
@@ -832,39 +836,39 @@ width: calc(100% + 100px);
   margin-left: -250px;
   margin-right: -250px;
   box-sizing: border-box;
-   border-color:  blue;}
+   border-color:    lightskyblue;}
 
    .top__line, .second__line {
 width: calc(100% + 100px);
   margin-left: -250px;
   margin-right: -250px;
   box-sizing: border-box;
-   border-color: #718096}
+   border-color: rgb(229, 231, 235)}
   
 .personal {
-  font-size: 40px;
+  font-size: 20px;
   font-weight: bold;
    font-family:  "inter", sans-serif;
   
 }
 
 .personal__price {
-  font-size: 70px ;
+  font-size: 48px ;
   margin-top: -15px;
 }
 
 .monthly {
   font-family:  "inter", sans-serif;
-  font-size: 30px;
+  font-size: 16px;
   letter-spacing: 1.5px;
   margin-top: -20px;
-  margin-bottom: 60px;
+
   color:#718096;
   font-weight: bold;
 }
 
 .pricing__for {
-  font-size:30px;
+  font-size:20px;
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5;
 }
@@ -874,7 +878,7 @@ width: calc(100% + 100px);
   margin-left: -40px;
   line-height: 60px;
   text-align: center;
-  font-size: 25px;
+  font-size: 16px;
   color:#718096;
   font-family:  "inter", sans-serif;
    margin-top: -15px;
@@ -882,10 +886,10 @@ width: calc(100% + 100px);
 
 .personal__button {
   margin-top: 30px;
-  font-size: 20px;
+  font-size: .875rem;
   border: none;
   padding: 20px;
-  width: 200px;
+  width: 250px;
    border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
@@ -897,38 +901,37 @@ width: calc(100% + 100px);
 
 }
 .pricing__panels2 {
-  border: solid 2px grey;
-  width: 500px;
+  border: solid 2px rgb(229, 231, 235);
+  width: 400px;
   padding: 50px;
   display: flex;
   flex-direction: column;
   align-items:center ;
-  height:900px ;
-background-color:rgb(89, 89, 180) ;
+background-color:rgb(102, 126, 234); ;
   border-radius: 10px;}
 
   .business {
-  font-size: 40px;
+  font-size: 20px;
   font-weight: bold;
    font-family:  "inter", sans-serif;
   color:white}
 
    .personal__price2 {
-  font-size: 70px ;
+  font-size: 48px ;
   margin-top: -15px;
 color: white}
 
   .monthly2 {
   font-family:  "inter", sans-serif;
-  font-size: 30px;
+  font-size: 16px;
   letter-spacing: 1.5px;
   margin-top: -20px;
-  margin-bottom: 60px;
+
   color:white;
   font-weight: bold;}
 
   .pricing__for2 {
-  font-size:30px;
+  font-size:20px;
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5;
   color:white;
@@ -938,7 +941,7 @@ color: white}
   margin-left: -40px;
   line-height: 60px;
   text-align: center;
-  font-size: 25px;
+  font-size: 16px;
   color:#718096;
   font-family:  "inter", sans-serif;
    margin-top: -15px;
@@ -947,10 +950,10 @@ color: white}
 
 .personal__button2 {
   margin-top: 30px ;
-  font-size: 20px;
+  font-size: .875rem;
   border: none;
   padding: 20px;
-  width: 200px;
+  width: 250px;
    border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
@@ -963,13 +966,13 @@ color: white}
 }
 
   .pricing__panels3{
-  border: solid 2px grey;
-  width: 500px;
+  border: solid 2px rgb(229, 231, 235);
+  width: 400px;
   padding: 50px;
   display: flex;
   flex-direction: column;
   align-items:center ;
-  height:900px ;
+  
   border-top: solid 5px linear-gradient(115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100%); 
   border-radius: 10px;
 position: relative;}
@@ -990,26 +993,26 @@ position: relative;}
 }
 
   .enterprise {
-  font-size: 40px;
+  font-size: 20px;
   font-weight: bold;
    font-family:  "inter", sans-serif;}
 
    .personal__price3 {
-  font-size: 70px ;
+  font-size: 48px ;
   margin-top: -15px;}
 
 .monthly3 {
   font-family:  "inter", sans-serif;
-  font-size: 30px;
+  font-size: 16px;
   letter-spacing: 1.5px;
   margin-top: -20px;
-  margin-bottom: 60px;
+
   color:#718096;
   font-weight: bold;
 }
 
 .pricing__for3 {
-  font-size:30px;
+  font-size:20px;
   font-family:  "inter", sans-serif;
   letter-spacing: 1.5;
 }
@@ -1019,7 +1022,7 @@ position: relative;}
   margin-left: -40px;
   line-height: 60px;
   text-align: center;
-  font-size: 25px;
+  font-size: 16px;
   color:#718096;
   font-family:  "inter", sans-serif;
    margin-top: -15px;
@@ -1027,10 +1030,10 @@ position: relative;}
 
 .personal__button3 {
   margin-top: 30px;
-  font-size: 20px;
+  font-size: .875rem;
   border: none;
   padding: 20px;
-  width: 200px;
+  width: 250px;
    border-top-left-radius: 30px;
     border-top-right-radius: 30px;
     border-bottom-left-radius: 30px;
@@ -1050,10 +1053,10 @@ box-shadow: 0 15px 30px rgba(0,0,0,0.35);
 
 .pricing__all{
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
   align-items:center;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 40px;
   margin-bottom: 100px;
   
 }
@@ -1178,7 +1181,7 @@ margin-top: 200px;
   border: none;
   padding: 16px;
   margin: 0 12px;
-  transition: transform .3s ease;background-color .3s ease;
+  transition: transform .3s ease;background-color: .3s ease;
 }
 
 .left__tag, .right__tag {
@@ -1463,7 +1466,7 @@ text-underline-offset: 10px;}
 
   
 
-@media (max-width:1493px) {
+@media (max-width:1024px) {
     
   .logo {
     margin: 0 auto;
@@ -1475,13 +1478,38 @@ text-underline-offset: 10px;}
     display: none;
   }
 .all__elements {
-  display: flex;
+ 
   flex-direction: column;
   align-items: center;
   justify-content: center;
 
 }
 
+.templates__page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 100px;}
+
+
+  .email__button {
+    margin-left: 170;
+    margin-top: 90px;
+  }
+
+  .template__img {
+display: flex;
+  align-items: center;
+  justify-content: center;
+ padding: unset;
+
+}
+.template__header {
+  font-size: 30px;
+  width: 700px;
+  
+}
 .templates__text {
   text-align: center;
 
@@ -1549,8 +1577,10 @@ text-underline-offset: 10px;}
 
 .value__page {
   display: flex;
-  flex-direction: column;
-  
+  /* flex-direction: column;
+   */
+  justify-content: flex-start;
+flex-wrap: wrap;
   
 }
 
