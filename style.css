@@ -289,9 +289,8 @@ margin-left: 0px;}
 .templates__page{
  width: 40%
 }
-.sitting {
-  width: calc(100% - 40%)
-}
+
+
 
 .sitting__image {
 width: 100%;
@@ -1492,12 +1491,12 @@ text-underline-offset: 10px;}
   justify-content: center;
   margin-bottom: 100px;
   width: 100%;
-  max-width: 100%
+  max-width: 1500px
 }
 
 
   .email__button {
-    margin-left: -340px;
+    margin-left: -310px;
     margin-top: 90px;
   }
 
@@ -1530,6 +1529,7 @@ text-underline-offset: 10px;}
 }
 .sitting__image {
   width: 100%;
+  
 } 
 
 .features__list {
