@@ -263,7 +263,7 @@ margin-left: 0px;}
     display: flex;
     align-items: center;
     justify-content: space-between;
-   flex-wrap: wrap;
+
     width:100%;
     max-width:  1280px;
     margin: 0 auto;
@@ -290,7 +290,9 @@ margin-left: 0px;}
  width: 40%
 }
 
-
+.sitting {
+  width: 50%
+}
 
 .sitting__image {
 width: 100%;
@@ -559,7 +561,7 @@ font-size: 25px;
 
 /* Steps */
 .steps__image {
-  height: 350px
+ width: 75%;
 }
 
 .steps__images {
@@ -1181,6 +1183,7 @@ margin-top: 200px;
   padding: 16px;
   margin: 0 12px;
   transition: transform .3s ease;background-color: .3s ease;
+
 }
 
 .left__tag, .right__tag {
@@ -1194,7 +1197,7 @@ margin-top: 200px;
 
 .testimonials__container {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-around;
   align-items: center;
 }
 
@@ -1496,8 +1499,9 @@ text-underline-offset: 10px;}
 
 
   .email__button {
-    margin-left: -310px;
+    margin-left: -504px;
     margin-top: 90px;
+    width: 50%;
   }
 
   .template__img {
@@ -1505,7 +1509,7 @@ text-underline-offset: 10px;}
   align-items: center;
   justify-content: center;
  padding: unset;
- width: 50%;
+ width: 80%;
 
 }
 .template__header {
@@ -1528,10 +1532,29 @@ text-underline-offset: 10px;}
   text-align: center;
 }
 .sitting__image {
-  width: 100%;
+  width: 150%;
   
 } 
 
+.sitting{
+  width: 100%;
+}
+.features__page{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.features__h2,.features__h2__two,.features__h2__three,.features__h2__four,.features__h2__five,.features__h2__six{
+  text-align: center;
+}
+
+
+.features__para{
+  text-align: center;
+  margin-bottom: 100px;
+}
 .features__list {
  
   display: flex;
@@ -1539,22 +1562,32 @@ text-underline-offset: 10px;}
   margin: 0 auto;
   max-width: fit-content;
 }
+.shield{
+  margin-left: 80px;
+  margin-top: -60px;
+}
 
-#quality__work{
+ #quality__work{
   display: flex;
-;
   flex-direction: column-reverse;
   align-items: center;
   justify-content: center;
+} 
+.quality__h1{
+  font-size: 36px;
+  text-align: center;
+}
+.quality__para{
+  font-size: 16px;
+  text-align: center;
+  
 }
 
-.whole__page{
+ .whole__page{
     text-align: center;
     display:flex;
-    flex-direction: column;
-    align-items:center;}
-
-
+    align-items:center;
+  justify-content: center;}
 
 
 
