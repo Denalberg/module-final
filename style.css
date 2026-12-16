@@ -1512,11 +1512,7 @@ text-underline-offset: 10px;}
  width: 80%;
 
 }
-.template__header {
-  font-size: 30px;
- 
-  
-}
+
 .templates__text {
   text-align: center;
 
@@ -1763,8 +1759,11 @@ justify-content: center;
 .testimonials__text {
   text-align: center;
   margin-left: unset;
+  width: unset;
 }
-
+.test__h1 {
+  font-size: 40px;
+}
 
 .test__buttons {
   display: flex;
@@ -1862,6 +1861,7 @@ font-size: 20px;
     }
 .hero__1{
   width:100%;
+  height: unset;
  
   
 }
@@ -2002,9 +2002,9 @@ margin-bottom: 80px;
 
  
   
-.test__h1, .test__h2, .test__para, .testimonial__rating, .test__h3, .test__para2, .pic__h, .pic__p
+ .test__para, .testimonial__rating, .test__h3, .test__para2, .pic__h, .pic__p
 {
-  font-size:20px;
+  font-size:14px;
 }
 
 
@@ -2039,9 +2039,7 @@ flex-direction: column;
 
 
 
-.class__number1 {
-  font-size: 60px;
-}
+
 
 
 
@@ -2075,11 +2073,13 @@ max-width: 300px;}
 
 
 }
-/* @media (max-width: 393px){
+@media (max-width: 439px){
 .email__button {
-  width: unset;
-  margin-left: unset;
+  width: 50%;
+  margin-left: -200px;
+}
+.sitting {
+  width: 180%;
 }
 
-
-} */
+}
